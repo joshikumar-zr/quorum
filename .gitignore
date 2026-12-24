@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+/design/
+.quorum/
+/test/quorum-*/
+*.app/
+*.dmg
+*.pem
+*.p12
+.npmrc
+.env*
+*.log
+.DS_Store
+*.png

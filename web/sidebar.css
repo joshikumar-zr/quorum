@@ -1,0 +1,97 @@
+.Summit .library-rail {
+  width:clamp(230px,19.5vw,270px); display:flex; padding:0 12px; overflow:hidden;
+  background:linear-gradient(155deg,#e6f0ff,#f2f7ff 65%,#ebf3ff); border-color:#cfddf0;
+  --hover:#ffffffad; --secondary:#516580
+}
+.library-top,.library-brand,.library-heading,.chat-row,.library-hit { display:flex; align-items:center }
+.library-top .desktop-toggle { margin-left:auto }
+.library-top { justify-content:space-between; padding:0 6px 0 9px; min-height:54px }
+.library-top .lights { padding:0; height:auto; gap:6px }
+.library-top .lights i { width:11px; height:11px }
+.library-rail button { min-width:0; padding:9px 10px; border-radius:9px; gap:11px; justify-content:flex-start; font-weight:510; font-size:14px }
+.library-rail button:focus-visible { outline-offset:-2px }
+.library-rail button:hover,.chat-row:hover,.chat-row:focus-within { background:var(--hover) }
+.library-rail button svg { color:var(--secondary); width:18px; height:18px }
+.library-rail button:hover svg,.library-rail .new-debate svg { color:var(--accent) }
+.library-rail .library-top button,.library-rail .library-heading button { padding:6px }
+.library-brand { gap:10px; padding:6px 9px 19px; font-size:22px; letter-spacing:-1.1px }
+.library-brand .brand { margin:0; padding:0 }
+.library-brand strong { font-weight:680 }
+.library-rail .new-debate {
+  background:white; color:var(--accent); font-weight:640; border:1px solid #cfdef5;
+  box-shadow:0 2px 4px #2649710a,0 5px 14px #26497105
+}
+.library-rail .new-debate:hover { background:#fbfdff; border-color:#9cbcf5 }
+.library-rail nav { gap:3px }
+.library-rail kbd { font:12px DM; color:#52668a }
+.library-scroll { padding:0 0 12px; flex:1; min-height:0; overflow:auto; scrollbar-width:thin }
+.library-heading { font-size:12px; letter-spacing:.015em; font-weight:650; color:var(--secondary); justify-content:space-between; padding:0 6px 0 10px; height:30px; margin:17px 0 3px }
+.library-heading>svg { width:14px; height:14px; margin-right:7px }
+.library-rail .library-heading button svg { width:16px; height:16px }
+.library-rail .project { width:100%; padding-block:8px; font-size:13.5px; gap:10px }
+.library-rail .project svg:first-child { color:#4d82cf; fill:#d1e4ff }
+.library-rail .project svg:last-child { width:13px; margin-left:auto }
+.library-rail .project[aria-expanded=true] { color:#1854be }
+.folder-chats { border-left:1px solid #c8d9f0; margin-left:18px; padding-left:4px }
+.folder-chats small { font-size:12px; padding:5px 9px }
+.chat-row { border-radius:9px }
+.library-rail .chat-row button { font-size:13px; font-weight:460; gap:10px; padding:9px 3px 9px 10px }
+.chat-row button:first-child { flex:1 }
+.library-rail .chat-row svg { width:15px; height:15px }
+.library-rail button span { text-overflow:ellipsis; overflow:hidden; white-space:nowrap }
+.library-rail .chat-row button:last-child { padding:7px; margin-right:2px }
+.library-rail .chat-row button:first-child:hover { background:transparent }
+.chat-row[data-current=true] { background:#dbe9ff; color:#194aab }
+.library-bottom { border-top:1px solid #d2e0f4; padding:9px 0 13px; display:grid; gap:1px }
+.library-bottom button { font-size:13px; color:#405670 }
+.library-rail .compact-projects,.Summit .phone-toggle,.library-shade { display:none }
+.library-dialog { color:var(--ink); background:white; width:min(450px,92vw); padding:0; border:0; border-radius:18px; box-shadow:0 8px 45px #243c6529,0 0 0 1px #d8e3f6; max-height:80dvh }
+.library-dialog::backdrop { background:#122c5340; backdrop-filter:blur(4px) }
+.library-dialog>div { padding:18px }
+.library-dialog h3 { font-size:17px; margin:0 }
+.library-dialog .row { padding:0 0 12px 6px }
+.library-dialog input { width:100%; border:1px solid #ccd8e9; padding:12px 13px; background:#f8fbff; border-radius:10px; color:inherit; font:inherit; margin-bottom:12px }
+.library-dialog input:focus { outline:2px solid #225fea70 }
+.library-dialog button { padding:10px; border-radius:9px; white-space:normal; text-align:left; overflow-wrap:anywhere }
+.library-dialog button:not(.primary):hover { background:#eff5ff }
+.library-dialog>div>button { width:100%; justify-content:flex-start }
+.library-dialog form button { margin-left:auto; padding-inline:16px }
+.library-dialog small { font-size:12px; font-weight:430; margin:3px 0 }
+.library-hit button:first-child { flex:1; min-width:0; justify-content:flex-start; gap:13px }
+.library-dialog.anchored { margin:0; width:210px; border-radius:13px }
+.library-dialog.anchored>div { padding:6px }
+.library-dialog.anchored::backdrop { background:transparent; backdrop-filter:none }
+@media(min-width:721px) {
+  .Summit .library-rail[data-compact=true] { width:70px; padding:0 11px }
+  .library-rail[data-compact=true] :is(.library-scroll,.lights,strong,button span,kbd) { display:none }
+  .library-rail[data-compact=true] :is(.library-top,.library-brand,button) { justify-content:center; padding-inline:0 }
+  .library-rail[data-compact=true] .compact-projects { display:flex }
+  .library-rail[data-compact=true] .library-bottom { margin-top:auto }
+}
+@media(max-height:950px) {
+  .library-heading { margin-top:10px }
+  .library-rail .chat-row button { padding-block:7px }
+  .library-scroll { padding-bottom:5px }
+}
+@media(max-height:875px) {
+  .library-brand { padding-block:2px 12px }
+  .library-top { min-height:45px }
+  .library-heading { margin-top:6px; height:25px }
+  .library-rail .project,.library-rail nav button,.library-bottom button { padding-block:7px }
+  .library-bottom { padding-block:6px }
+}
+@media(max-height:785px) and (min-width:721px) {
+  .library-rail .chat-row button,.library-rail .project,.library-rail nav button,.library-bottom button { padding-block:5px }
+  .library-brand { padding-block:0 8px }
+  .library-top { min-height:40px }
+}
+@media(max-width:720px) {
+  .Summit .library-rail,.library-rail .desktop-toggle { display:none }
+  .Summit .phone-toggle { display:flex }
+  .Summit .trail .phone-toggle svg { width:19px; height:19px; opacity:1 }
+  .Summit .library-rail[data-open=true] { display:flex; position:fixed; inset:0 auto 0 0; z-index:6; width:min(305px,88vw); box-shadow:0 0 35px #162d593b }
+  .library-shade { position:fixed; inset:0; background:#15264142; display:block; z-index:5 }
+  .library-rail .chat-row button:last-child { padding-inline:11px }
+  .library-rail .chat-row button { font-size:14px }
+  .library-rail kbd { display:none }
+}
